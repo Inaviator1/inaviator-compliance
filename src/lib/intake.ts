@@ -1,5 +1,5 @@
 export const FLEET_SIZES = [
-  "1 aircraft (Single-Pilot)",
+  "1 aircraft",
   "2–5 aircraft",
   "6–10 aircraft",
   "11+ aircraft",

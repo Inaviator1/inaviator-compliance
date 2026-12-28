@@ -57,7 +57,7 @@ export default function HomePage() {
               </div>
               <ul className="hero-facts">
                 <li>Packages from $2,950 flat</li>
-                <li>2–3 week turnaround</li>
+                <li>2–3 weeks for documentation</li>
                 <li>Async by email</li>
               </ul>
               <Countdown />
@@ -91,7 +91,7 @@ export default function HomePage() {
               ))}
             </div>
             <p className="fine-print">
-              Single-pilot organizations in which one pilot is the sole individual performing every function in support of the flight may have a narrower set of Part 5 duties under §5.9(e). The gap audit identifies which requirements apply to the certificate.
+              Under 14 CFR § 5.9(e), the single-pilot exemptions apply only when one pilot is the sole individual performing all functions related to conducting or directly supporting the safe operation of the aircraft. A one-aircraft operator with additional pilots or other operational staff needs the full Part 5 provisions. We confirm eligibility at the Gap Audit.
             </p>
           </div>
         </section>
@@ -137,13 +137,13 @@ export default function HomePage() {
             </p>
             <div className="price-grid price-grid-tiers">
               <article className="price-card">
-                <p className="price-kicker">Single-Pilot / 1 Aircraft</p>
+                <p className="price-kicker">Qualifying Single-Pilot</p>
                 <h3>Right-sized Part 5 package</h3>
                 <p className="price">
                   $2,950 <span>flat</span>
                 </p>
                 <ul>
-                  <li>Built around qualifying single-pilot §5.9 exemptions</li>
+                  <li>For a § 5.9(e) operation where one pilot performs every related function</li>
                   <li>Tailored hazard-reporting workflow</li>
                   <li>Risk matrix for the operation you actually fly</li>
                   <li>FAA Declaration of Compliance readiness package</li>
@@ -205,6 +205,12 @@ export default function HomePage() {
                 Ask about the retainer
               </a>
             </article>
+            <p className="fine-print">
+              The $2,950 package is for a qualifying single-pilot operation under 14 CFR § 5.9(e): one pilot is the sole individual performing all functions related to conducting or directly supporting the safe operation of the aircraft. A one-aircraft operator with additional pilots or other operational staff needs the full Part 5 provisions. We confirm eligibility at the Gap Audit.
+            </p>
+            <p className="fine-print">
+              The 2–3 weeks covers delivery of the tailored documentation, counted from when we have the operator&apos;s materials. The operator then puts the SMS into practice before signing its Declaration of Compliance.
+            </p>
 
             <ol className="steps">
               <li>
