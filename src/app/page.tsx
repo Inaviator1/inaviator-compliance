@@ -153,7 +153,7 @@ export default function HomePage() {
                 </a>
               </article>
               <article className="price-card featured">
-                <p className="price-kicker">Small Fleet (2–5 Aircraft)</p>
+                <p className="price-kicker">Small Fleet (Up to 5 Aircraft)</p>
                 <p className="popular-badge">Most Popular</p>
                 <h3>Full tailored 4-pillar SMS</h3>
                 <p className="price">
@@ -206,7 +206,7 @@ export default function HomePage() {
               </a>
             </article>
             <p className="fine-print">
-              The $2,950 package is for qualifying single-pilot operators under 14 CFR § 5.9(e), where one pilot handles every function tied to safe flight operations. If you have other pilots or operational staff, your SMS needs the full Part 5 provisions. We&apos;ll confirm which applies during your Gap Audit.
+              The $2,950 package is for qualifying single-pilot operators under 14 CFR § 5.9(e), where one pilot handles every function tied to safe flight operations. If you fly one aircraft with other pilots or operational staff, the $4,950 package covers the full Part 5 provisions. We&apos;ll confirm which applies during your Gap Audit.
             </p>
             <p className="fine-print">
               We deliver your tailored documentation in 2–3 weeks once we have your materials. Your team then puts the SMS into practice before you sign your Declaration of Compliance.
