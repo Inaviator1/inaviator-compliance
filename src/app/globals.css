@@ -776,6 +776,11 @@ h3 {
   .price-grid-tiers {
     grid-template-columns: 1fr;
   }
+
+  .hero-facts {
+    flex-direction: column;
+    gap: 0;
+  }
 }
 
 @media (max-width: 860px) {

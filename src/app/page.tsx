@@ -91,7 +91,7 @@ export default function HomePage() {
               ))}
             </div>
             <p className="fine-print">
-              Under 14 CFR § 5.9(e), the single-pilot exemptions apply only when one pilot is the sole individual performing all functions related to conducting or directly supporting the safe operation of the aircraft. A one-aircraft operator with additional pilots or other operational staff needs the full Part 5 provisions. We confirm eligibility at the Gap Audit.
+              Flying as a true one-person operation? Part 5 excuses qualifying single-pilot operators from some requirements, and we can tailor your manual accordingly.
             </p>
           </div>
         </section>
@@ -143,7 +143,7 @@ export default function HomePage() {
                   $2,950 <span>flat</span>
                 </p>
                 <ul>
-                  <li>For a § 5.9(e) operation where one pilot performs every related function</li>
+                  <li>Built for qualifying single-pilot operators</li>
                   <li>Tailored hazard-reporting workflow</li>
                   <li>Risk matrix for the operation you actually fly</li>
                   <li>FAA Declaration of Compliance readiness package</li>
@@ -206,10 +206,10 @@ export default function HomePage() {
               </a>
             </article>
             <p className="fine-print">
-              The $2,950 package is for a qualifying single-pilot operation under 14 CFR § 5.9(e): one pilot is the sole individual performing all functions related to conducting or directly supporting the safe operation of the aircraft. A one-aircraft operator with additional pilots or other operational staff needs the full Part 5 provisions. We confirm eligibility at the Gap Audit.
+              The $2,950 package is for qualifying single-pilot operators under 14 CFR § 5.9(e), where one pilot handles every function tied to safe flight operations. If you have other pilots or operational staff, your SMS needs the full Part 5 provisions. We&apos;ll confirm which applies during your Gap Audit.
             </p>
             <p className="fine-print">
-              The 2–3 weeks covers delivery of the tailored documentation, counted from when we have the operator&apos;s materials. The operator then puts the SMS into practice before signing its Declaration of Compliance.
+              We deliver your tailored documentation in 2–3 weeks once we have your materials. Your team then puts the SMS into practice before you sign your Declaration of Compliance.
             </p>
 
             <ol className="steps">
