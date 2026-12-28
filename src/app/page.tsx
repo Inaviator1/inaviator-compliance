@@ -100,10 +100,10 @@ export default function HomePage() {
           <div className="wrap founder-grid">
             <figure className="founder-photo">
               <Image
-                src="/images/founder-flightdeck.jpg"
-                alt="A corporate pilot reviewing a safety checklist in a flight deck at dawn"
+                src="/images/london-founder.jpg"
+                alt="London Harrah smiling in pilot uniform beside a jet"
                 fill
-                sizes="(max-width: 860px) 100vw, 42vw"
+                sizes="(max-width: 860px) min(100vw - 32px, 420px), 38vw"
               />
             </figure>
             <article className="founder-note">
@@ -120,7 +120,7 @@ export default function HomePage() {
               <p>
                 Whether you operate a single aircraft or a growing fleet, you&apos;re always welcome to reach out. We&apos;re here to help make the path to compliance calm, clear, and manageable.
               </p>
-              <p className="founder-signoff">— Founder, Inaviator Compliance</p>
+              <p className="founder-signoff">— London Harrah, Founder, Inaviator Compliance</p>
               <p className="credential-strip">Corporate Pilot · Two Part 135 Operations · U.S. Navy Veteran</p>
             </article>
           </div>

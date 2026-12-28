@@ -404,16 +404,18 @@ h3 {
 }
 
 .founder-grid {
-  grid-template-columns: 0.9fr 1.1fr;
+  grid-template-columns: minmax(240px, 0.78fr) 1.22fr;
   align-items: start;
 }
 
 .founder-photo {
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1200 / 1555;
+  width: 100%;
 }
 
 .founder-photo img {
-  object-position: 62% 40%;
+  object-fit: cover;
+  object-position: center 18%;
 }
 
 .founder-note p {
@@ -824,7 +826,9 @@ h3 {
   }
 
   .founder-photo {
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 1200 / 1555;
+    width: min(100%, 420px);
+    margin-inline: auto;
   }
 
   .cleared-media {
