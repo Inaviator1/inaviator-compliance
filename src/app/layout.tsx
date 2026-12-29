@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { IBM_Plex_Mono, Newsreader, Source_Sans_3 } from "next/font/google";
+import { CONTACT_EMAIL } from "@/lib/web3forms";
 import "./globals.css";
 
 const newsreader = Newsreader({
@@ -42,6 +43,18 @@ export const metadata: Metadata = {
   },
 };
 
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Inaviator Compliance",
+  url: siteUrl,
+  email: CONTACT_EMAIL,
+  founder: {
+    "@type": "Person",
+    name: "London Harrah",
+  },
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -50,6 +63,10 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${newsreader.variable} ${sourceSans.variable} ${plexMono.variable}`}>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
         {children}
       </body>
     </html>
