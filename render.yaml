@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: inaviator-compliance
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: out
+    envVars:
+      - key: NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY
+        sync: false
+    domains:
+      - inaviatorcompliance.com
